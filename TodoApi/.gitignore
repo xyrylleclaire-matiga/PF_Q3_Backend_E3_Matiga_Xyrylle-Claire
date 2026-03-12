@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+
+# SQLite database (local only)
+*.db
+*.db-shm
+*.db-wal
+
+# User settings
+*.user
+.vs/
+
+# Secrets
+appsettings.Development.json
